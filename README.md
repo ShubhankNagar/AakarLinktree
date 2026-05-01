@@ -3,7 +3,9 @@
 
 A high-end, immersive "linktree" experience designed for **Aakar Fabrics**, a premium boutique in Kota, Rajasthan. This project replaces generic link-in-bio tools with a custom, luxury interface that reflects the brand's commitment to elegance and craftsmanship.
 
-![Aakar Fabrics Logo](assets/Logo.png)
+<div align="center">
+  <img src="assets/Logo.png" alt="Aakar Fabrics Logo" width="120" />
+</div>
 
 ## ✨ Premium Features
 
