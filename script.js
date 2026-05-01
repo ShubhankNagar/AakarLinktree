@@ -124,24 +124,22 @@
 
     resize(); // Guaranteed correct after window.load
 
-    const MAX = canvas.width < 600 ? 80 : 150;
+    const MAX = canvas.width < 600 ? 35 : 60; // Subtle count for luxury feel
 
     class Particle {
       constructor(isInitial) {
-        // isInitial = true: spread across the entire visible screen from frame 1
-        // isInitial = false: spawn from the bottom half so they rise up continuously
         this.x = Math.random() * canvas.width;
         this.y = isInitial
           ? Math.random() * canvas.height            // fill entire screen on load
           : canvas.height * 0.5 + Math.random() * canvas.height * 0.5; // bottom half on respawn
 
-        this.s    = Math.random() * 3 + 1.5;           // size: 1.5 – 4.5px
-        this.sx   = (Math.random() - 0.5) * 0.8;       // horizontal drift
-        this.sy   = -(Math.random() * 2.0 + 1.0);      // upward speed: 1–3 px/frame
-        this.baseO = Math.random() * 0.65 + 0.35;      // opacity: 0.35 – 1.0
-        this.p    = Math.random() * Math.PI * 2;        // pulse phase
-        this.ps   = Math.random() * 0.04 + 0.02;       // pulse speed
-        this.alpha = 1;                                 // actual draw alpha (for fade out at top)
+        this.s    = Math.random() * 1.2 + 0.4;       // size: 0.4 – 1.6px (tiny, delicate)
+        this.sx   = (Math.random() - 0.5) * 0.25;    // very gentle horizontal drift
+        this.sy   = -(Math.random() * 0.5 + 0.2);    // slow, gentle upward float: 0.2–0.7 px/frame
+        this.baseO = Math.random() * 0.35 + 0.1;     // very soft opacity: 0.1 – 0.45
+        this.p    = Math.random() * Math.PI * 2;      // pulse phase
+        this.ps   = Math.random() * 0.015 + 0.005;   // slow, gentle twinkle
+        this.alpha = 1;
       }
 
       update() {
