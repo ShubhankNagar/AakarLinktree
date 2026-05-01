@@ -1,0 +1,12 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project temporary files
+.tmp/
+*.log
+
+# Editor settings
+.vscode/
+.idea/
+.gemini/
