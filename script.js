@@ -1,6 +1,38 @@
 (function () {
   'use strict';
 
+  // Tells the <head> fallback that this script loaded and will reveal the items.
+  window.aakarReady = true;
+
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // ===== VISITOR SOURCE (?src=ig | shop | google | fb) =====
+  // Each entry point carries its own tag, so the shop can see in the chat where a visitor came from.
+  const SOURCE_NOTES = {
+    ig: ' I found you on Instagram.',
+    google: ' I found you on Google.',
+    fb: ' I found you on Facebook.',
+    shop: ' I visited your boutique.'
+  };
+  const source = new URLSearchParams(window.location.search).get('src');
+  const sourceNote = SOURCE_NOTES[source] || '';
+
+  if (sourceNote) {
+    const message = encodeURIComponent('Hello Aakar Fabrics! ✨' + sourceNote);
+    document.querySelectorAll('a[href^="https://wa.me/"]').forEach(link => {
+      link.href = link.href.split('?')[0] + '?text=' + message;
+    });
+  }
+
+  // In the shop the visitor has just been served, so the review link leads.
+  if (source === 'shop') {
+    const links = document.querySelector('.links');
+    if (links) links.classList.add('links--review-first');
+  }
+
+  const year = document.getElementById('year');
+  if (year) year.textContent = new Date().getFullYear();
+
   // ===== STAGGERED REVEAL ANIMATION =====
   const staggerItems = document.querySelectorAll('.stagger-item');
   if (staggerItems.length > 0) {
@@ -19,12 +51,13 @@
   }
 
   // ===== 3D TILT EFFECT (Vanilla Tilt) =====
-  // We loaded vanilla-tilt in the HTML. Initialize on elements with data-tilt.
-  if (typeof VanillaTilt !== 'undefined') {
-    VanillaTilt.init(document.querySelectorAll("[data-tilt]"));
+  // Only worth loading where there is a mouse to follow. The library initialises [data-tilt] itself.
+  if (!reduceMotion && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    const tilt = document.createElement('script');
+    tilt.src = 'https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js';
+    tilt.async = true;
+    document.head.appendChild(tilt);
   }
-
-
 
   // ===== LIQUID RIPPLE EFFECT ON LINKS =====
   const linkCards = document.querySelectorAll('.link-card');
@@ -76,7 +109,7 @@
             inner.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D4A853" stroke-width="2" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>';
             setTimeout(() => { inner.innerHTML = originalHTML; }, 2000);
           }
-        });
+        }).catch(err => console.error('Error copying link:', err));
       }
     });
   }
@@ -111,7 +144,7 @@
   // Use window load so canvas.width/height are 100% reliable
   window.addEventListener('load', function () {
     const canvas = document.getElementById('particles-canvas');
-    if (!canvas) return;
+    if (!canvas || reduceMotion) return;
 
     const ctx = canvas.getContext('2d');
     let particles = [];

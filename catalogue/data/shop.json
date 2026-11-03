@@ -1,0 +1,66 @@
+{
+  "name": "Aakar Fabrics",
+  "whatsapp": "919530295221",
+  "phone": "+919530295221",
+  "phoneDisplay": "+91 95302 95221",
+  "address": "444, Swami Vivekananda Nagar, near Kota University, Kota, Rajasthan",
+  "mapUrl": "https://maps.app.goo.gl/PGpbMrvtiFk2seQ37",
+  "instagram": "https://www.instagram.com/aakar.fabrics/",
+  "fabricsCsvUrl": "",
+  "services": [
+    {
+      "title": "Stitching & alterations",
+      "text": "Tailoring for lehengas, blouses, suits and dresses. Custom lehengas usually take 2 to 4 weeks.",
+      "message": "Hi Aakar Fabrics! I'd like to know about stitching charges and delivery time."
+    },
+    {
+      "title": "Matching centre",
+      "text": "Saree fall, blouse matching, petticoat and lining (astar) for your outfit.",
+      "message": "Hi Aakar Fabrics! I need matching (fall / lining / blouse piece). Can you help?"
+    },
+    {
+      "title": "Lehengas",
+      "text": "Bridal, festive, party and designer lehengas, starting at ₹2,500.",
+      "message": "Hi Aakar Fabrics! I'd like to see your lehenga collection and prices."
+    },
+    {
+      "title": "Outfits on rent",
+      "text": "Occasion outfits on rent, such as for Navratri. Ask what is available for your date.",
+      "message": "Hi Aakar Fabrics! Do you have outfits on rent? Please share what is available and the charges."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I get the price of a fabric?",
+      "a": "Open the fabric and tap the WhatsApp button. Your message reaches us with the fabric's code, and we reply with the current price and availability."
+    },
+    {
+      "q": "Do you also stitch the outfit?",
+      "a": "Yes. We do tailoring and alterations. Custom lehengas usually take 2 to 4 weeks. Message us with your design for the charges and delivery date."
+    },
+    {
+      "q": "Can I get lining, fall and matching from you?",
+      "a": "Yes. Our matching centre has saree fall, blouse matching, petticoat and lining (astar)."
+    },
+    {
+      "q": "What do lehengas cost?",
+      "a": "Lehengas start at ₹2,500. The price depends on the fabric and the work."
+    },
+    {
+      "q": "Can I rent an outfit?",
+      "a": "We offer outfits on rent for occasions such as Navratri. Message us with your date to check what is available and the charges."
+    },
+    {
+      "q": "How should I care for the fabric?",
+      "a": "Each fabric lists general care guidance. For embroidered, zari and net fabrics, dry cleaning is the safest choice. Please confirm the care for your piece when you buy."
+    },
+    {
+      "q": "Will the fabric look exactly like the photos?",
+      "a": "Colours can look slightly different on each screen. Images marked \"Style preview\" are illustrations of how a fabric can look when stitched, not photos of a finished outfit."
+    },
+    {
+      "q": "Where is the shop?",
+      "a": "444, Swami Vivekananda Nagar, near Kota University, Kota, Rajasthan. Use the directions button below to open Google Maps."
+    }
+  ]
+}

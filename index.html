@@ -3,7 +3,7 @@
 
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Aakar Fabrics | आकार — Weaving Dreams, Stitching Style</title>
   <meta name="description"
     content="Aakar Fabrics — Premium boutique in Kota, Rajasthan. Custom lehengas, bridal wear, ethnic fabrics, personal styling & tailoring." />
@@ -11,10 +11,15 @@
   <meta property="og:title" content="Aakar Fabrics | आकार" />
   <meta property="og:description"
     content="Premium boutique in Kota, Rajasthan. Custom lehengas, bridal wear, ethnic fabrics & personal styling." />
-  <meta property="og:image" content="assets/Logo.png" />
+  <meta property="og:image" content="https://shubhanknagar.github.io/AakarLinktree/assets/share.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://shubhanknagar.github.io/AakarLinktree/" />
   <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://shubhanknagar.github.io/AakarLinktree/" />
 
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://shubhanknagar.github.io/AakarLinktree/assets/share.jpg" />
   <link rel="icon" href="assets/Logo.png" type="image/png" />
   <meta name="theme-color" content="#0a0305" />
 
@@ -25,6 +30,40 @@
     rel="stylesheet" />
 
   <link rel="stylesheet" href="style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ClothingStore",
+    "name": "Aakar Fabrics",
+    "alternateName": "आकार",
+    "description": "Boutique and fabric store in Kota, Rajasthan. Designer fabrics, custom lehengas, tailoring and matching.",
+    "url": "https://shubhanknagar.github.io/AakarLinktree/",
+    "image": "https://shubhanknagar.github.io/AakarLinktree/assets/share.jpg",
+    "telephone": "+919530295221",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "444, Swami Vivekananda Nagar, near Kota University",
+      "addressLocality": "Kota",
+      "addressRegion": "Rajasthan",
+      "addressCountry": "IN"
+    },
+    "hasMap": "https://maps.app.goo.gl/PGpbMrvtiFk2seQ37",
+    "sameAs": [
+      "https://www.instagram.com/aakar.fabrics/",
+      "https://www.facebook.com/people/Aakar/61554805711288/"
+    ]
+  }
+  </script>
+
+  <script>
+    // The entrance animation is opt-in, so content stays visible if scripts fail or motion is reduced.
+    (function (root) {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      root.classList.add('js-anim');
+      setTimeout(function () { if (!window.aakarReady) root.classList.remove('js-anim'); }, 3000);
+    })(document.documentElement);
+  </script>
 </head>
 
 <body>
@@ -62,9 +101,10 @@
         <p class="profile__subtitle">Weaving Dreams, Stitching Style</p>
       </div>
 
-      <div class="profile__rating glass-badge">
+      <a class="profile__rating glass-badge" href="https://maps.app.goo.gl/PGpbMrvtiFk2seQ37" target="_blank"
+        rel="noopener noreferrer">
         <span class="star">★</span> 5.0 Google Rating
-      </div>
+      </a>
     </section>
 
     <!-- Links Section -->
@@ -85,14 +125,32 @@
           </div>
           <div class="link-card__text">
             <span class="link-card__title">WhatsApp Us</span>
-            <span class="link-card__desc">For custom orders & styling</span>
+            <span class="link-card__desc">Ask price, stock or stitching</span>
           </div>
         </div>
       </a>
 
-      <!-- 2. Rate Us -->
+      <!-- 2. Fabric Catalogue -->
+      <a href="catalogue/" class="link-card stagger-item" data-tilt data-tilt-max="5" data-tilt-speed="400"
+        data-tilt-perspective="1000">
+        <div class="link-card__bg"></div>
+        <div class="link-card__border"></div>
+        <div class="link-card__inner">
+          <div class="link-card__icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M3 3h8v8H3V3zm10 0h8v8h-8V3zM3 13h8v8H3v-8zm10 0h8v8h-8v-8z" />
+            </svg>
+          </div>
+          <div class="link-card__text">
+            <span class="link-card__title">Browse Our Fabrics</span>
+            <span class="link-card__desc">Collection, details & price on WhatsApp</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- 3. Rate Us -->
       <a href="https://search.google.com/local/writereview?placeid=ChIJK4GL_pyFbzkRnkC2bVM4caQ" target="_blank"
-        rel="noopener noreferrer" class="link-card stagger-item" data-tilt data-tilt-max="5" data-tilt-speed="400"
+        rel="noopener noreferrer" class="link-card link-card--review stagger-item" data-tilt data-tilt-max="5" data-tilt-speed="400"
         data-tilt-perspective="1000">
         <div class="link-card__bg"></div>
         <div class="link-card__border"></div>
@@ -109,7 +167,7 @@
         </div>
       </a>
 
-      <!-- 3. Visit Store -->
+      <!-- 4. Visit Store -->
       <a href="https://maps.app.goo.gl/PGpbMrvtiFk2seQ37" target="_blank" rel="noopener noreferrer"
         class="link-card link-card--map stagger-item" data-tilt data-tilt-max="5" data-tilt-speed="400"
         data-tilt-perspective="1000">
@@ -129,7 +187,7 @@
         </div>
       </a>
 
-      <!-- 4. Call Us -->
+      <!-- 5. Call Us -->
       <a href="tel:+919530295221" class="link-card stagger-item" data-tilt data-tilt-max="5" data-tilt-speed="400"
         data-tilt-perspective="1000">
         <div class="link-card__bg"></div>
@@ -148,8 +206,8 @@
         </div>
       </a>
 
-      <!-- 5. Instagram -->
-      <a href="https://www.instagram.com/aakar.fabrics?igsh=MWhwdHpjaHlwcmtlZw==" target="_blank"
+      <!-- 6. Instagram -->
+      <a href="https://www.instagram.com/aakar.fabrics/" target="_blank"
         rel="noopener noreferrer" class="link-card stagger-item" data-tilt data-tilt-max="5" data-tilt-speed="400"
         data-tilt-perspective="1000">
         <div class="link-card__bg"></div>
@@ -168,7 +226,7 @@
         </div>
       </a>
 
-      <!-- 6. Facebook -->
+      <!-- 7. Facebook -->
       <a href="https://www.facebook.com/people/Aakar/61554805711288/" target="_blank" rel="noopener noreferrer"
         class="link-card stagger-item" data-tilt data-tilt-max="5" data-tilt-speed="400" data-tilt-perspective="1000">
         <div class="link-card__bg"></div>
@@ -192,7 +250,7 @@
     <!-- Footer -->
     <footer class="footer stagger-item">
       <div class="footer__brand">
-        <span>© 2025 Aakar Fabrics</span>
+        <span>© <span id="year">2026</span> Aakar Fabrics</span>
         <span class="footer__dot">•</span>
         <span>Kota, Rajasthan</span>
       </div>
@@ -203,7 +261,7 @@
   </main>
 
   <!-- Floating WhatsApp CTA -->
-  <a href="https://wa.me/919530295221" target="_blank" rel="noopener noreferrer" class="fab-whatsapp" id="fabWhatsapp"
+  <a href="https://wa.me/919530295221?text=Hello%20Aakar%20Fabrics!%20%E2%9C%A8" target="_blank" rel="noopener noreferrer" class="fab-whatsapp" id="fabWhatsapp"
     aria-label="Chat on WhatsApp">
     <div class="fab-whatsapp__inner">
       <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
@@ -213,8 +271,6 @@
     </div>
   </a>
 
-  <!-- Vanilla-tilt JS (Lightweight 3D tracking) -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
   <script src="script.js"></script>
 </body>
 
